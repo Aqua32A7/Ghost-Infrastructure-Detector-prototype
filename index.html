@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ghost Infrastructure Detector — Expose Fraud in 10 Seconds</title>
+  <meta name="description" content="AI-powered agent that cross-examines every public infrastructure project using satellite imagery, procurement data, and anomaly scoring." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-inner fade-up">
+      <span class="hero-badge"><span class="badge-dot"></span>Powered by Google Gemini + ADK</span>
+      <h1 class="display">Ghost Infrastructure<br /><em>Detector</em></h1>
+      <p class="hero-sub">India loses ₹4.5 lakh crore annually to infrastructure fraud.<br />We expose it in <span class="highlight">10 seconds</span>.</p>
+      <p class="source-tag">Based on CAG Audit Reports 2021–2023 · data.gov.in</p>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="section" id="problem">
+    <div class="container fade-up">
+      <p class="section-label">01 — The Problem</p>
+      <div class="split">
+        <h2 class="display display--md">Public money <em>vanishes</em> into projects that never existed.</h2>
+        <p class="body-text">Roads on paper. Schools without bricks. Hospitals that exist only in spreadsheets. India's infrastructure pipeline leaks billions every year — and audits arrive years too late.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card fade-up">
+          <p class="stat-value">₹4.5L Cr</p>
+          <p class="stat-label">Lost annually to infra fraud</p>
+          <p class="stat-source">CAG Reports 2021–2023</p>
+        </div>
+        <div class="stat-card fade-up">
+          <p class="stat-value">5–7 yrs</p>
+          <p class="stat-label">Average time to detect a ghost project</p>
+          <p class="stat-source">Manual Audit Cycle</p>
+        </div>
+        <div class="stat-card fade-up">
+          <p class="stat-value">< 3%</p>
+          <p class="stat-label">Of flagged funds ever recovered</p>
+          <p class="stat-source">PAC Submissions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION ===== -->
+  <section class="section" id="solution">
+    <div class="container fade-up">
+      <p class="section-label">02 — Our Solution</p>
+      <h2 class="display display--md">An AI agent that <em>cross-examines</em> every public project.</h2>
+      <p class="body-text body-text--wide">Ghost Infrastructure Detector fuses procurement records, satellite imagery, and on-ground signals — then asks a Gemini-powered agent one question: <span class="highlight-link">does this project actually exist?</span></p>
+      <div class="features-grid">
+        <div class="feature-card fade-up">
+          <h3 class="feature-title">Multi-source ingestion</h3>
+          <p class="feature-desc">Pulls tender data from data.gov.in, GeM, and state portals — normalized into a single project graph.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <h3 class="feature-title">Satellite verification</h3>
+          <p class="feature-desc">Compares Sentinel-2 and Planet imagery against project coordinates and timelines for built/unbuilt evidence.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <h3 class="feature-title">Anomaly scoring</h3>
+          <p class="feature-desc">Detects suspicious cost-per-km, vendor clusters, and identical bid patterns across schemes.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <h3 class="feature-title">Citizen evidence loop</h3>
+          <p class="feature-desc">Geo-tagged photo submissions and RTI responses feed back into the agent's confidence score.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" id="how">
+    <div class="container fade-up">
+      <p class="section-label">03 — How It Works</p>
+      <h2 class="display display--md">Four steps. <em>Ten seconds.</em></h2>
+      <div class="steps">
+        <div class="step fade-up">
+          <span class="step-num">01</span>
+          <span class="step-title">Ingest</span>
+          <p class="step-desc">Tender, contract, and disbursement records are pulled from public APIs and parsed into a structured project record.</p>
+        </div>
+        <div class="step fade-up">
+          <span class="step-num">02</span>
+          <span class="step-title">Locate</span>
+          <p class="step-desc">Project coordinates are resolved — from explicit lat/long, address geocoding, or tender description NLP.</p>
+        </div>
+        <div class="step fade-up">
+          <span class="step-num">03</span>
+          <span class="step-title">Verify</span>
+          <p class="step-desc">The Gemini agent inspects satellite tiles across the project timeline and compares against expected built footprint.</p>
+        </div>
+        <div class="step fade-up">
+          <span class="step-num">04</span>
+          <span class="step-title">Flag & Report</span>
+          <p class="step-desc">Mismatches are scored, ranked, and surfaced with evidence trails ready for journalists and auditors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section class="section" id="timeline">
+    <div class="container fade-up">
+      <p class="section-label">04 — Workflow Timeline</p>
+      <h2 class="display display--md">From tender to <em>verdict</em>.</h2>
+      <p class="body-text body-text--wide">What happens inside the system between the moment a project is published and the moment it is flagged.</p>
+
+      <div class="timeline">
+        <div class="timeline-line-bg"></div>
+
+        <div class="timeline-item timeline-left fade-up">
+          <div class="timeline-content">
+            <span class="timeline-time">T + 0S</span>
+            <h3 class="timeline-title">Tender published</h3>
+            <p class="timeline-desc">A new contract appears on data.gov.in or a state portal. Webhook listener pushes it into the ingest queue.</p>
+          </div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-spacer"></div>
+        </div>
+
+        <div class="timeline-item timeline-right fade-up">
+          <div class="timeline-spacer"></div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <span class="timeline-time">T + 1S</span>
+            <h3 class="timeline-title">Schema normalization</h3>
+            <p class="timeline-desc">Raw fields are mapped to the unified Project schema — vendor, value, scope, geography, timeline.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-left fade-up">
+          <div class="timeline-content">
+            <span class="timeline-time">T + 2S</span>
+            <h3 class="timeline-title">Geo-resolution</h3>
+            <p class="timeline-desc">Address strings, ward codes, and free-text descriptions are resolved to lat/long via NLP + gazetteer lookup.</p>
+          </div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-spacer"></div>
+        </div>
+
+        <div class="timeline-item timeline-right fade-up">
+          <div class="timeline-spacer"></div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <span class="timeline-time">T + 4S</span>
+            <h3 class="timeline-title">Satellite pull</h3>
+            <p class="timeline-desc">Sentinel-2 tiles for the project polygon are fetched at three timestamps: pre-tender, mid-execution, post-completion.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-left fade-up">
+          <div class="timeline-content">
+            <span class="timeline-time">T + 6S</span>
+            <h3 class="timeline-title">Vision diff</h3>
+            <p class="timeline-desc">Gemini compares tiles against expected footprint — road length, building outline, land-use change.</p>
+          </div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-spacer"></div>
+        </div>
+
+        <div class="timeline-item timeline-right fade-up">
+          <div class="timeline-spacer"></div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <span class="timeline-time">T + 8S</span>
+            <h3 class="timeline-title">Anomaly scoring</h3>
+            <p class="timeline-desc">Cost-per-unit, vendor concentration, and bid-pattern signals are layered on top of the visual evidence.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-left fade-up">
+          <div class="timeline-content">
+            <span class="timeline-time">T + 10S</span>
+            <h3 class="timeline-title">Verdict & evidence</h3>
+            <p class="timeline-desc">Project receives a confidence score. If flagged, an evidence dossier — imagery, records, anomalies — is generated automatically.</p>
+          </div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-spacer"></div>
+        </div>
+
+        <div class="timeline-item timeline-right fade-up">
+          <div class="timeline-spacer"></div>
+          <div class="timeline-dot-wrap"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <span class="timeline-time">Continuous</span>
+            <h3 class="timeline-title">Citizen feedback</h3>
+            <p class="timeline-desc">Geo-tagged photos and RTI replies stream back into the agent, retraining its priors over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p class="source-tag">Ghost Infrastructure Detector · Prototype</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
